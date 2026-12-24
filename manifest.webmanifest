@@ -1,0 +1,1 @@
+{"name": "DestiQora", "short_name": "DestiQora", "start_url": "./", "display": "standalone", "background_color": "#e9ecff", "theme_color": "#5b45e0", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
