@@ -1,6 +1,4 @@
-/* Asli reviews yahan likhein. Har review ek line me, aakhir me comma.
-   Jab yahan kam se kam ek review hoga, sample reviews apne aap hat jayenge.
-   Udaharan (aage ke // hata kar apna likhein): */
+
 const REVIEWS=[
-  // {name:'User ka naam', stars:5, date:'DD-MM-YYYY', text:'User ne jo kaha'},
+  // {name:'Somu ✓', stars:5, date:'24-12-2026', text:'This site is really good. Its all services are useful for everyone. I highly recommend this website to everyone to use it and do their work properly without any issues.'},
 ];
