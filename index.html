@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DestiQora – roz ke kaam ke free tools</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='34' height='34' aria-hidden='true'><rect width='32' height='32' rx='10' fill='%235b45e0'/><path d='M10 8h6a8 8 0 010 16h-6z' fill='none' stroke='%23fff' stroke-width='3'/><circle cx='15' cy='16' r='2.5' fill='%23ffb648'/></svg>">
+<meta name="description" content="DestiQora: photo, signature, PDF aur calculator ke free browser tools."><meta property="og:title" content="DestiQora"><meta property="og:description" content="Roz ke kaam ke free tools">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#top"><svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#5b45e0"/><path d="M10 8h6a8 8 0 010 16h-6z" fill="none" stroke="#fff" stroke-width="3"/><circle cx="15" cy="16" r="2.5" fill="#ffb648"/></svg> DestiQora</a>
+<nav><a href="#tools">Tools</a><a href="#" data-info="about">About</a><a href="#" data-info="faq">Help</a><a href="#" data-info="contact">Contact</a><button id="theme" class="btn small">Dark mode</button></nav></header>
+<main id="top">
+<section class="hero"><h1>Form, PDF aur hisaab, sab ek jagah</h1>
+<p>Free tools. Aapki files aapke phone me hi rehti hain, kahin upload nahi hoti.</p>
+<input id="search" type="search" list="names" placeholder="Kya karna hai? Jaise: PDF, signature, GST"></section>
+<div id="home"></div><div id="tools"><div id="chips"></div><div id="list"></div></div>
+<section class="clay box"><h2>Kaise kaam karta hai</h2><p>1. Tool chunein. 2. File ya jaankari dein. 3. Result download karein. Files aapke browser me hi process hoti hain. Kuch PDF aur QR tools ki libraries internet se load hoti hain.</p></section><datalist id="names"></datalist>
+<section id="reviews"><h2>Users ke reviews</h2><div id="revs" class="revs"></div>
+<div class="glasswrap"><div class="glass"><label>Aapka naam<input id="rn"></label><label>Aapka anubhav<textarea id="rt" rows="3"></textarea></label><button class="btn" id="rs">Review WhatsApp par bhejein</button></div></div></section>
+</main>
+<footer><svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#5b45e0"/><path d="M10 8h6a8 8 0 010 16h-6z" fill="none" stroke="#fff" stroke-width="3"/><circle cx="15" cy="16" r="2.5" fill="#ffb648"/></svg><p>Roz ke digital kaam ke liye aasaan tools.</p><nav class="fl"><a href="#tools">All tools aur categories</a><a href="#" data-info="about">About</a><a href="#" data-info="contact">Contact</a><a href="#" data-info="faq">FAQ & Help</a><a href="#" data-info="privacy">Privacy</a><a href="#" data-info="terms">Terms</a><a href="#" data-info="disc">Disclaimer</a><a href="#" data-info="data">Mera data</a><a href="#" data-info="feedback">Feedback</a></nav><p>© 2026 DestiQora<br>Crafted with DestiQora ♡</p></footer>
+<dialog id="dlg"><div class="dhead"><h2 id="dt"></h2><button class="btn small" id="close">Band karein</button></div><div id="form"></div><div id="prev"></div><p id="msg" role="status"></p><div id="out"></div><footer>Crafted with DestiQora ♡</footer></dialog>
+<dialog id="info"><div class="dhead"><h2 id="it"></h2><button class="btn small" id="iclose">Band karein</button></div><div class="clay box" id="ib"></div><footer>Crafted with DestiQora ♡</footer></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="reviews.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
